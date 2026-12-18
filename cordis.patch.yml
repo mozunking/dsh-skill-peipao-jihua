@@ -1,0 +1,5 @@
+# dsh-skill-peipao-jihua · bundle 补丁：向 Host 插件清单插入一行。
+# 插件只做一件事：注册技能 peipao-jihua（读包内 SKILL.md）。停用即在插件管理里关掉，不动任何文件。
+- insert:
+    - id: skill-peipao-jihua
+      name: dsh-skill-peipao-jihua

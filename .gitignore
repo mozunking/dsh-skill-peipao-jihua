@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+.prepublish/
+
+# 注意：index.json 是市场索引，必须提交，不要加进忽略
+
+# 自检产物（本机跑出来的截图与结果，不进市场包）
+自检/

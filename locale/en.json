@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Student Peipao - study planning skill",
+    "description": "Registers one Agent Skill, peipao-jihua (Planning): from a grade and a target - a term, a holiday, an exam countdown, postgraduate entrance, a job search - the agent back-plans instead of listing wishes: weekly skeleton from measured available hours, milestones one action can verify, ABC three-tier tasks, If-Then fallbacks, a named accountability partner. The bundle carries SKILL.md, 8 references and scripts/make_plan.py (Python standard library only), about 100 KB. The plugin reads SKILL.md from inside its own package only: no network calls, no writes outside the package.",
+    "detail": "docs/DETAIL.md"
+  }
+}

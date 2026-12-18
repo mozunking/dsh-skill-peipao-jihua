@@ -1,0 +1,43 @@
+{
+  "name": "dsh-skill-peipao-jihua",
+  "version": "1.0.0",
+  "description": "DSH Agent Skill bundle: the Student Peipao planning skill. Registers peipao-jihua so an agent can back-plan a term, a holiday or an exam countdown into a schedule that survives day three. Ships SKILL.md, 8 references and a stdlib-only Python load checker.",
+  "type": "module",
+  "main": "index.js",
+  "license": "SEE LICENSE IN ./LICENSE",
+  "author": { "name": "mozunking", "url": "https://github.com/mozunking" },
+  "repository": { "type": "git", "url": "git+https://github.com/mozunking/dsh-skill-peipao-jihua.git" },
+  "bugs": { "url": "https://github.com/mozunking/dsh-skill-peipao-jihua/issues" },
+  "homepage": "https://github.com/mozunking/dsh-skill-peipao-jihua#readme",
+  "keywords": ["dsh", "dsh-bundle", "dsh-plugin", "agent-skill", "education", "planning", "study-plan", "time-management", "family", "chinese"],
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./SKILL.md": "./SKILL.md",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "版权与授权声明.md",
+    "cordis.patch.yml",
+    "market.json",
+    "locale/",
+    "icon.svg",
+    "docs/",
+    "references/",
+    "scripts/",
+    "tests/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "verify": "node scripts/verify.mjs",
+    "market:index": "node scripts/make-index.mjs"
+  },
+  "dependencies": null,
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

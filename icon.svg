@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Student planning icon">
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#eaf3ff"/>
+  <rect x="86" y="34" width="12" height="28" rx="6" fill="#2f7ce0"/>
+  <rect x="158" y="34" width="12" height="28" rx="6" fill="#2f7ce0"/>
+  <rect x="52" y="46" width="152" height="152" rx="20" fill="#ffffff" fill-opacity="0.92" stroke="#1d5fd1" stroke-width="6"/>
+  <path d="M55 66a17 17 0 0 1 17-17h112a17 17 0 0 1 17 17v16H55z" fill="#1d5fd1"/>
+  <rect x="68" y="104" width="28" height="22" rx="6" fill="#7eb2f2"/>
+  <rect x="112" y="104" width="28" height="22" rx="6" fill="#dce9fb"/>
+  <rect x="156" y="104" width="28" height="22" rx="6" fill="#7eb2f2"/>
+  <rect x="68" y="136" width="28" height="22" rx="6" fill="#dce9fb"/>
+  <rect x="112" y="136" width="28" height="22" rx="6" fill="#7eb2f2"/>
+  <rect x="156" y="136" width="28" height="22" rx="6" fill="#ffffff" stroke="#1d5fd1" stroke-width="4"/>
+  <path d="M162 140l6 7 12-13" fill="none" stroke="#1d5fd1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="68" y="168" width="28" height="22" rx="6" fill="#7eb2f2"/>
+  <rect x="112" y="168" width="28" height="22" rx="6" fill="#dce9fb"/>
+  <rect x="156" y="168" width="28" height="22" rx="6" fill="#dce9fb"/>
+  <rect x="44" y="214" width="120" height="12" rx="6" fill="#dce9fb"/>
+  <rect x="44" y="214" width="76" height="12" rx="6" fill="#2f7ce0"/>
+  <path d="M186 206l18 13-18 13" fill="none" stroke="#1d5fd1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "学生陪跑 · 做规划技能",
+    "description": "注册一个智能体技能 peipao-jihua（做规划·做计划）：给年级和目标（学期、寒假、考前 100 天、考研、求职），智能体按倒排而非列愿望来排——按实测可用时长生成周骨架、里程碑必须一个动作能量出来、任务分 ABC 三档、崩之前就写好 If-Then、指定对账人。随包 SKILL.md、8 份 references、scripts/make_plan.py（只需 Python 标准库），约 100 KB。插件运行期只读包内 SKILL.md：不联网、不写包外文件。",
+    "detail": "docs/DETAIL.md"
+  }
+}
