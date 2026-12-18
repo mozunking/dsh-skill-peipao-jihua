@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Student Peipao DSH bundle",
+    "zh": "学生陪跑计划 · DSH 技能插件"
+  },
+  "description": {
+    "en": "DSH skill bundles published from this repository. Add this repository as a plugin source in DeepSeek Harness > Plugins > Discover, then install.",
+    "zh": "本仓库发布的 DSH 技能插件，可在「插件 → 发现」里添加本仓库地址后安装。"
+  },
+  "metadata": {
+    "categories": {
+      "agent-skills": {
+        "title": {
+          "en": "Agent skills",
+          "zh": "智能体技能"
+        }
+      }
+    },
+    "labels": {
+      "no-network": {
+        "title": {
+          "en": "Plugin makes no network calls",
+          "zh": "插件运行期不联网"
+        }
+      },
+      "offline-first": {
+        "title": {
+          "en": "Works offline",
+          "zh": "离线可用"
+        }
+      },
+      "printable-templates": {
+        "title": {
+          "en": "Ships printable plan templates",
+          "zh": "内含可打印计划表模板"
+        }
+      },
+      "family-facing": {
+        "title": {
+          "en": "Written for parents and students",
+          "zh": "面向家长与学生"
+        }
+      },
+      "stdlib-script": {
+        "title": {
+          "en": "Bundled script needs only the Python standard library",
+          "zh": "附带脚本只需 Python 标准库"
+        }
+      }
+    },
+    "sortKeys": {
+      "popularity": {
+        "title": {
+          "en": "Popularity",
+          "zh": "热度"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-skill-peipao-jihua",
+      "title": {
+        "en": "Student Peipao - study planning skill",
+        "zh": "学生陪跑 · 做规划技能"
+      },
+      "description": {
+        "en": "Adds one Agent Skill, peipao-jihua (做规划 · 做计划). Give it a grade and a target - a term plan, a winter break, the last 100 days before an exam, postgraduate entrance, a job search - and it back-plans instead of listing wishes: weekly skeleton built from measured available hours, milestones one action can verify, ABC three-tier tasks, If-Then fallbacks written before the day breaks, and a named accountability partner. Ships 8 references (back-planning algorithm with four overload tiers, 14 pitfalls, printable five-level plan sheet, holiday template, streak recovery, procrastination handling, methodology review, resource channels) plus scripts/make_plan.py, which exits non-zero when the plan does not fit the hours rather than letting you pretend. About 100 KB, no images. The plugin itself only reads SKILL.md from inside the package: no network, no writes outside the package.",
+        "zh": "注册一个智能体技能 peipao-jihua（做规划 · 做计划）。给它年级和目标——学期规划、寒假、考前 100 天、考研、求职——它做的是倒排而不是列愿望：按实测可用时长生成周骨架、里程碑必须「一个动作能量出来」、任务分 ABC 三档、给会崩的日子提前写死 If-Then、指定对账人。随包 8 份 references（倒排算法与超载四档、14 条踩坑、可打印五级计划表、假期模板、断签救赎、拖延处理、方法论评审、资源渠道）＋ scripts/make_plan.py（排不下就退出码 1 报错，不许硬排）。约 100 KB，不含图片。插件运行期只读包内 SKILL.md：不联网、不写包外文件。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTdHVkZW50IHBsYW5uaW5nIGljb24iPgogIDxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiByeD0iNDgiIGZpbGw9IiNlYWYzZmYiLz4KICA8cmVjdCB4PSI4NiIgeT0iMzQiIHdpZHRoPSIxMiIgaGVpZ2h0PSIyOCIgcng9IjYiIGZpbGw9IiMyZjdjZTAiLz4KICA8cmVjdCB4PSIxNTgiIHk9IjM0IiB3aWR0aD0iMTIiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjMmY3Y2UwIi8+CiAgPHJlY3QgeD0iNTIiIHk9IjQ2IiB3aWR0aD0iMTUyIiBoZWlnaHQ9IjE1MiIgcng9IjIwIiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuOTIiIHN0cm9rZT0iIzFkNWZkMSIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPHBhdGggZD0iTTU1IDY2YTE3IDE3IDAgMCAxIDE3LTE3aDExMmExNyAxNyAwIDAgMSAxNyAxN3YxNkg1NXoiIGZpbGw9IiMxZDVmZDEiLz4KICA8cmVjdCB4PSI2OCIgeT0iMTA0IiB3aWR0aD0iMjgiIGhlaWdodD0iMjIiIHJ4PSI2IiBmaWxsPSIjN2ViMmYyIi8+CiAgPHJlY3QgeD0iMTEyIiB5PSIxMDQiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyMiIgcng9IjYiIGZpbGw9IiNkY2U5ZmIiLz4KICA8cmVjdCB4PSIxNTYiIHk9IjEwNCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjIyIiByeD0iNiIgZmlsbD0iIzdlYjJmMiIvPgogIDxyZWN0IHg9IjY4IiB5PSIxMzYiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyMiIgcng9IjYiIGZpbGw9IiNkY2U5ZmIiLz4KICA8cmVjdCB4PSIxMTIiIHk9IjEzNiIgd2lkdGg9IjI4IiBoZWlnaHQ9IjIyIiByeD0iNiIgZmlsbD0iIzdlYjJmMiIvPgogIDxyZWN0IHg9IjE1NiIgeT0iMTM2IiB3aWR0aD0iMjgiIGhlaWdodD0iMjIiIHJ4PSI2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxZDVmZDEiIHN0cm9rZS13aWR0aD0iNCIvPgogIDxwYXRoIGQ9Ik0xNjIgMTQwbDYgNyAxMi0xMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ1ZmQxIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxyZWN0IHg9IjY4IiB5PSIxNjgiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyMiIgcng9IjYiIGZpbGw9IiM3ZWIyZjIiLz4KICA8cmVjdCB4PSIxMTIiIHk9IjE2OCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjIyIiByeD0iNiIgZmlsbD0iI2RjZTlmYiIvPgogIDxyZWN0IHg9IjE1NiIgeT0iMTY4IiB3aWR0aD0iMjgiIGhlaWdodD0iMjIiIHJ4PSI2IiBmaWxsPSIjZGNlOWZiIi8+CiAgPHJlY3QgeD0iNDQiIHk9IjIxNCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNkY2U5ZmIiLz4KICA8cmVjdCB4PSI0NCIgeT0iMjE0IiB3aWR0aD0iNzYiIGhlaWdodD0iMTIiIHJ4PSI2IiBmaWxsPSIjMmY3Y2UwIi8+CiAgPHBhdGggZD0iTTE4NiAyMDZsMTggMTMtMTggMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkNWZkMSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "mozunking",
+      "homepage": "https://github.com/mozunking/dsh-skill-peipao-jihua",
+      "repository": {
+        "url": "https://github.com/mozunking/dsh-skill-peipao-jihua"
+      },
+      "metadata": {
+        "category": "agent-skills",
+        "keywords": [
+          "dsh",
+          "dsh-bundle",
+          "dsh-plugin",
+          "agent-skill",
+          "education",
+          "planning",
+          "study-plan",
+          "time-management",
+          "family",
+          "chinese"
+        ],
+        "labels": [
+          "no-network",
+          "offline-first",
+          "printable-templates",
+          "family-facing",
+          "stdlib-script"
+        ],
+        "sortKeys": {
+          "popularity": 90
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797582261,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mozunking/dsh-skill-peipao-jihua",
+            "commit": "3c4c715ae5c10bbfd4305a5e4c32370a7dbdf561"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
